@@ -49,3 +49,11 @@ Download the HTML files and open them locally. The fictional Northline example r
 👉 [**Get the Full 6-Skill Pro Suite ($29 one-time · USDT/USDC or Card Early-Access Waitlist)**](https://xuj43761-coder.github.io/ship-cro-kit/?utm_source=github&utm_medium=readme)
 
 [Claude Code Skills](https://code.claude.com/docs/en/skills) · [Cursor Skills announcement](https://forum.cursor.com/t/cursor-2-4-skills/149402) · [OpenClaw Skills](https://docs.openclaw.ai/tools/skills)
+
+
+## One-Line Install (Claude Code / Cursor / Codex / Antigravity)
+
+```bash
+npx skills add xuj43761-coder/ship-cro-kit
+```
+
